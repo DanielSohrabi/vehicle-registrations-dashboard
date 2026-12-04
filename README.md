@@ -1,12 +1,15 @@
-# React + Vite
+# Vehicle Registrations Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive data visualization web application built with **React**, **Vite**, and **i18next** for exploring new vehicle registration trends across time and categories, complete with **English (`en`)** and **French (`fr`)** localization.
 
-Currently, two official plugins are available:
+## Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Interactive Data Visualizations:** Explore vehicle registration data through dynamic bar and line charts (`BarGraph.jsx`, `LineGraph.jsx`) powered by structured dataset records (`newVehicleRegistrations.json`).
+- **Bilingual Support (EN / FR):** Switch seamlessly between English and French UI copy via `i18next` and locale translation files (`public/locales/en/translation.json`, `public/locales/fr/translation.json`).
+- **Multi-View Navigation:** Navigate cleanly across the home overview, introduction, charts, and navigation bar components (`Home.jsx`, `Introduction.jsx`, `NavigationBar.jsx`).
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React, Vite, HTML/CSS
+- **Internationalization:** `i18next` (`en` & `fr` locale resources)
+- **Tooling:** ESLint (`eslint.config.js`), npm
